@@ -166,6 +166,11 @@ environment. Plug your own sources into `collector.collect`, your sender into
 `newspaper.publish`, your agent into `AgentClient`, and your search backend
 into `BoundedLogTools`.
 
+## Credits
+
+The vault design, the structure that says where every file lives, who writes it
+and how it is read, is by [Nano](https://github.com/aesouza98) ([site](https://aesouza98.github.io)).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
