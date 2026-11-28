@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>The Brain: a team buddy that orchestrates knowledge and agents</title>
+  <desc>The Brain sits between the team in Slack, a markdown vault, a DevOps investigation agent, a coding agent and bounded MCP tools, with a date-bounded peak mode underneath.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" fill="#ffffff"/>
+
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#0f172a">The Brain: a team buddy that orchestrates</text>
+  <text x="40" y="80" font-size="15" fill="#475569">It routes, remembers and relays. The specialist agents do the reasoning.</text>
+
+  <!-- Left column: knowledge pipeline -->
+  <g>
+    <rect x="40" y="120" width="220" height="90" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="150" y="152" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">Sources</text>
+    <text x="150" y="176" text-anchor="middle" font-size="13" fill="#475569">pager · board · repos · wiki</text>
+
+    <rect x="40" y="250" width="220" height="90" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="150" y="282" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">Collectors</text>
+    <text x="150" y="306" text-anchor="middle" font-size="13" fill="#475569">no LLM, write markdown</text>
+
+    <rect x="40" y="380" width="220" height="100" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+    <text x="150" y="412" text-anchor="middle" font-size="17" font-weight="600" fill="#064e3b">Vault</text>
+    <text x="150" y="436" text-anchor="middle" font-size="13" fill="#065f46">markdown + git</text>
+    <text x="150" y="456" text-anchor="middle" font-size="13" fill="#065f46">generated_at on every file</text>
+
+    <line x1="150" y1="210" x2="150" y2="248" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="150" y1="340" x2="150" y2="378" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Humans -->
+  <g>
+    <rect x="470" y="110" width="260" height="80" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="600" y="143" text-anchor="middle" font-size="17" font-weight="600" fill="#7c2d12">The team, in Slack</text>
+    <text x="600" y="166" text-anchor="middle" font-size="13" fill="#9a3412">questions · notes · PR review</text>
+    <line x1="600" y1="190" x2="600" y2="246" stroke="#64748b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Brain -->
+  <g>
+    <rect x="470" y="250" width="260" height="140" rx="16" fill="#eef2ff" stroke="#6366f1" stroke-width="2.5"/>
+    <text x="600" y="292" text-anchor="middle" font-size="24" font-weight="700" fill="#312e81">Brain</text>
+    <text x="600" y="318" text-anchor="middle" font-size="13" fill="#4338ca">orchestrates, does not reason</text>
+    <text x="600" y="346" text-anchor="middle" font-size="12" fill="#4f46e5">post once · say once · bounded</text>
+    <text x="600" y="366" text-anchor="middle" font-size="12" fill="#4f46e5">cited · asks the agent if the vault is empty</text>
+  </g>
+
+  <!-- Vault to Brain, and notes back as PRs -->
+  <line x1="260" y1="415" x2="470" y2="350" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="330" y="372" font-size="12" fill="#475569" transform="rotate(-17 330 372)">reads, cites</text>
+  <path d="M500 390 Q 400 500 262 462" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="318" y="508" font-size="12" fill="#475569">notes become PRs, a human merges</text>
+
+  <!-- Right column: agents and tools -->
+  <g>
+    <rect x="900" y="110" width="260" height="100" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+    <text x="1030" y="144" text-anchor="middle" font-size="17" font-weight="600" fill="#4c1d95">DevOps Agent</text>
+    <text x="1030" y="168" text-anchor="middle" font-size="13" fill="#5b21b6">investigates, summarizes</text>
+    <text x="1030" y="188" text-anchor="middle" font-size="13" fill="#5b21b6">one chat per thread</text>
+
+    <rect x="900" y="250" width="260" height="100" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+    <text x="1030" y="284" text-anchor="middle" font-size="17" font-weight="600" fill="#4c1d95">Coding agent</text>
+    <text x="1030" y="308" text-anchor="middle" font-size="13" fill="#5b21b6">docs, fixes, reports as draft PRs</text>
+    <text x="1030" y="328" text-anchor="middle" font-size="13" fill="#5b21b6">no credentials in the Brain</text>
+
+    <rect x="900" y="390" width="260" height="100" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+    <text x="1030" y="424" text-anchor="middle" font-size="17" font-weight="600" fill="#0c4a6e">MCP tools</text>
+    <text x="1030" y="448" text-anchor="middle" font-size="13" fill="#075985">bounded, read-only, allowlisted</text>
+    <text x="1030" y="468" text-anchor="middle" font-size="13" fill="#075985">logs · metrics</text>
+
+    <line x1="730" y1="290" x2="898" y2="165" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="730" y1="320" x2="898" y2="300" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="730" y1="355" x2="898" y2="435" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    <text x="790" y="425" font-size="11" fill="#475569">via the agent</text>
+  </g>
+
+  <!-- Peak mode strip -->
+  <g>
+    <line x1="600" y1="390" x2="600" y2="548" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="40" y="550" width="1120" height="100" rx="14" fill="#fefce8" stroke="#fde047" stroke-width="1.5"/>
+    <text x="64" y="582" font-size="16" font-weight="700" fill="#713f12">Peak mode (date-bounded, no-op outside the period)</text>
+
+    <rect x="64" y="596" width="340" height="40" rx="8" fill="#ffffff" stroke="#fde68a"/>
+    <text x="234" y="621" text-anchor="middle" font-size="13" fill="#78350f">Metrics line from Datadog, 3x a day</text>
+
+    <rect x="430" y="596" width="340" height="40" rx="8" fill="#ffffff" stroke="#fde68a"/>
+    <text x="600" y="621" text-anchor="middle" font-size="13" fill="#78350f">Shift handoff + snapshot, with a veto</text>
+
+    <rect x="796" y="596" width="340" height="40" rx="8" fill="#ffffff" stroke="#fde68a"/>
+    <text x="966" y="621" text-anchor="middle" font-size="13" fill="#78350f">Dependency status watch, on change only</text>
+  </g>
+</svg>
